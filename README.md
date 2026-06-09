@@ -44,13 +44,13 @@ The script will open a plotting window showing the processed EMG signal and dyna
 ## File format details
 - `all_emg_values.txt` — Example contents: the first line is a channel label (e.g. `A1`) then subsequent lines contain integer sample values (ADC counts or scaled values depending on export). `visual_EMG.py` currently reads the file with `pandas.read_csv(..., header=None, skiprows=1)` and treats the values as a numeric array.
 
-## Acknowledgements
-- BITalino for the acquisition hardware.
-- Standard signal-processing approach adapted for quick visualization and demonstration.
-
 ## Team Members
 - Ghazzl Hossam Eldin
 - Habiba Mamdouh
 - Jumana Amr
 - Malak Osama
 - Menna Nabil
+
+## Acknowledgements
+- BITalino for the acquisition hardware.
+- Standard signal-processing approach adapted for quick visualization and demonstration.
